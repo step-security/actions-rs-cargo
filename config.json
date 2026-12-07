@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "actions-rs/cargo",
+    "synced_tag": "v1.0.1",
+    "synced_commit": "ae10961054e4aa8b4aa7dffede299aaf087aa33b",
+    "archived": true
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "build"
+  }
+}
